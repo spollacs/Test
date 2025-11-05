@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalshi - The First Regulated Exchange for Trading on Events</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="6" fill="#00E396"/>
+                        <path d="M10 10L16 22L22 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="logo-text">Kalshi</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#markets">Markets</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-secondary">Log In</button>
+                    <button class="btn-primary">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Trade on what you know</h1>
+                <p class="hero-subtitle">The first regulated exchange for trading on the outcome of events. Turn your knowledge into profit.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary btn-large">Get Started</button>
+                    <button class="btn-secondary btn-large">Browse Markets</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">$50M+</div>
+                        <div class="stat-label">Total Volume</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">Active Markets</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">100K+</div>
+                        <div class="stat-label">Traders</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Markets -->
+    <section class="markets" id="markets">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Markets</h2>
+                <div class="market-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="politics">Politics</button>
+                    <button class="filter-btn" data-filter="economics">Economics</button>
+                    <button class="filter-btn" data-filter="climate">Climate</button>
+                    <button class="filter-btn" data-filter="sports">Sports</button>
+                </div>
+            </div>
+
+            <div class="markets-grid" id="markets-grid">
+                <!-- Markets will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Find a Market</h3>
+                    <p>Browse hundreds of markets on topics you know about - from politics and economics to weather and sports.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Make Your Prediction</h3>
+                    <p>Buy "Yes" if you think an event will happen, or "No" if you think it won't. Prices range from $0.01 to $0.99.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Win Money</h3>
+                    <p>If you're right, your shares pay out $1.00 each. Sell early to lock in profits or cut losses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Detail Modal -->
+    <div class="modal" id="market-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-modal">&times;</button>
+            <div id="modal-body">
+                <!-- Market details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Kalshi</h4>
+                    <p>The first CFTC-regulated exchange for trading on event outcomes.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Markets</h4>
+                    <ul>
+                        <li><a href="#politics">Politics</a></li>
+                        <li><a href="#economics">Economics</a></li>
+                        <li><a href="#climate">Climate</a></li>
+                        <li><a href="#sports">Sports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#learn">Learn</a></li>
+                        <li><a href="#api">API Docs</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#disclosures">Disclosures</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kalshi. All rights reserved. Trading involves risk.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
